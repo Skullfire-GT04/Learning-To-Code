@@ -6,7 +6,7 @@
 int main(){
 
     // you know nowadays most people would find using an app from the console
-    // to be cucumbersome and primitive, this is the age of GUI's after all
+    // to be cumbersome and primitive, this is the age of GUI's after all
     // but still knowing how to give output through the console is a must for all
     // programmers
 

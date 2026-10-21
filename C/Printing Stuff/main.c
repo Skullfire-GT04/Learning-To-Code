@@ -7,7 +7,7 @@ int main(){
     // it is defined in the stdio header
     printf("Hello, world!\n");
 
-    // you can use subsitution for printing stuff, like so
+    // you can use substitution for printing stuff, like so
 
     printf("I am %04d years old.\n", 19);
 
@@ -17,13 +17,13 @@ int main(){
 
     printf("My github name is %s.\n", name);
 
-    // you can also use floating point numbers as subsitution during printing
+    // you can also use floating point numbers as substitution during printing
 
     const float num1 = 2.142354f; // the 'f' is to indicate that this is a float not a double to the compiler
 
     printf("Here is a random number %04.2f\n", num1);
 
-    // now say you want to print something which indicates an error has occured
+    // now say you want to print something which indicates an error has occurred
     // you do so like so
 
     perror("Something went wrong !");
@@ -57,7 +57,7 @@ int main(){
     printf("%d\n", x); // normal
     printf("%10d\n", x); // with formatting (right justified)
     printf("%-10d\n", x); // left justified
-    printf("%010d\n", x); // padded with zeroes
+    printf("%010d\n", x); // padded with zeroes (right justified)
 
     // for characters
     // the format is %wc
@@ -77,7 +77,7 @@ int main(){
     printf("%f\n", a); // normal
     printf("%10.3f\n", a); // formatted (right justified)
     printf("%-7.3f\n", a); // formatted (left justified)
-    printf("%.3f\n", a); // only precision specified
+    printf("%.5f\n", a); // only precision specified
 
     // you can also print floating point numbers in scientific notation like so
     // the format is the same
@@ -89,7 +89,7 @@ int main(){
     // the format is %w.p s
     // w = width, p = count or number of character to be printed
 
-    const char* s = "This is a string exmaple.";
+    const char* s = "This is a string example.";
 
     printf("%s\n", s); // normal
     printf("%20.12s\n", s); // formatted (right justified)
@@ -97,7 +97,7 @@ int main(){
     printf("%.10s\n", s); // only count specified
 
 
-    // subsituting values for width or precision or count in formatted output
+    // substituting values for width or precision or count in formatted output
 
     /*
     in printf it is possible to provide the values for w and p via 
@@ -105,14 +105,14 @@ int main(){
 
     printf("%*.*f", width, precision, num);
 
-    here '*' symbol is used to subsitute the value which will be replaced by width and precision repectively
+    here '*' symbol is used to substitute the value which will be replaced by width and precision respectively
     */
 
     // like
     printf("%.*s\n", 12, s); // here 12 is the count value 
 
     // or
-    printf("%*.*f", 8, 5, a); // here 8 is the width and 5 is the precision
+    printf("%*.*f\n", 8, 5, a); // here 8 is the width and 5 is the precision
 
     return EXIT_SUCCESS;
 }

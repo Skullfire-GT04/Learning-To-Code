@@ -45,7 +45,7 @@ int main(){
 
     // now onto the scopes of variables
 
-    auto int temp = 12; // this is the default scope modifier, this vairable is only visible to the local function where it is defined
+    auto int temp = 12; // this is the default scope modifier, this variable is only visible to the local function where it is defined
     
     counter();
     counter();
@@ -54,12 +54,12 @@ int main(){
     // the next type of variables are kind of niche
     // but whatever bruv here ya go
 
-    volatile int x = 13; // volatile tells the compiler that this vairable may undergo changes by external souces during the execution of the program
+    volatile int x = 13; // volatile tells the compiler that this variable may undergo changes by external sources during the execution of the program
 
     // the next is the opposite of volatile is more widely used
     const int y = 134;
 
-    // 'const' tells the compiler that this vairable may not be changed during the execution of the program at any point
+    // 'const' tells the compiler that this variable may not be changed during the execution of the program at any point
 
     return 0;
 }

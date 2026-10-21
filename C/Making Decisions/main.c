@@ -94,7 +94,7 @@ int main(){
        now how to use the ternary operator
        the syntax goes like this
        conditional expression ? if true then this : if no then this one lol
-       i.e. expresison : if true : if false
+       i.e. expression ? if true : if false
     */
     const char* msg = registered ? "Welcome you are already registered!\n" : "We didn't find you name in the list, but we will register you now.\n";
     printf("%s", msg);

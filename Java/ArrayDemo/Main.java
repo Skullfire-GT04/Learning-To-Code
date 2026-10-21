@@ -29,7 +29,7 @@ class Main{
         // the format for instantiating one is like so
         // ArrayList identifier = new ArrayList<DataType>();
 
-        ArrayList grocery_list = new ArrayList<String>();
+        ArrayList<String> grocery_list = new ArrayList<String>();
 
         // adding items to the array list
         grocery_list.add("Lettuce");
@@ -38,7 +38,7 @@ class Main{
         grocery_list.add("Cheese");
 
         // deleting items
-        grocery_list.remove("Spinach")
+        grocery_list.remove("Spinach");
 
         // accessing elements
         String food = grocery_list.get(0);

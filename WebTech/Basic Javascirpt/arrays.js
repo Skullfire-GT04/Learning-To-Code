@@ -35,7 +35,7 @@ console.log(`Removed item : ${removed_item}`);
 // it works like so:
 // array_name.splice(starting_index, number_of_items_to_remove, items_to_add.....);
 
-// it removed the specified number of items starting from the given index and adds
+// it removes the specified number of items starting from the given index and adds
 // the items at the provided index
 
 // Like
