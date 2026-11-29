@@ -1,7 +1,7 @@
 What is a pointer?
 
 When I think of the word 'pointer' the first image that pops into my head is that of a person pointing to something, and that is actually a
-pretty solid (no one hears....) representation of the concept.
+pretty solid (no one hears the name....) representation of the concept.
 
 In really simple terms, a pointer is a variable which stores an address in memory. That's about it. There is nothing more to them.
 Sorry if you were expecting some really complicated explanation.

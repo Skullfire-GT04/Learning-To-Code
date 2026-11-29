@@ -1,4 +1,4 @@
-When more than one process (threads) try to change data, it results into something called 'data race'.
+When more than one process (threads) try to change the same data, it results into something called a 'data race'.
 It happens because of a-synchronization of the processes. Like say you write a process to read data and one to write data into a file.
 If the CPU executes the process of reading the file first v/s if the write operation is executed first, it will result in different outputs.
 

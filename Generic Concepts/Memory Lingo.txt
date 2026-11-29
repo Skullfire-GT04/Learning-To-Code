@@ -20,7 +20,7 @@ energy stored inside them, they represent a binary 1 otherwise if empty, they re
 
 Now the process of how RAM is made, accessed, read from, and wrote into is too complex and unnecessary for programmers to know, unless
 you want to design RAM yourself. If not then I would recommend you to not dwell on the specifics for too long. All you need to know as a programmer
-is that memory should we used wisely.
+is that memory should be used wisely.
 
 Structure of RAM:
 ________________________

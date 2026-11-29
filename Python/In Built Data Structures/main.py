@@ -87,8 +87,8 @@ but all you need to know about sets is that they are mutable, unordered and do n
 duplicate values, and they provide all the basic methods for performing set
 operations which are:
 
-(i) Unions (&)
-(ii) Intersection (|)
+(i) Unions (|)
+(ii) Intersection (&)
 (iii) Difference (-)
 (iv) Symmetric Difference (^)
 

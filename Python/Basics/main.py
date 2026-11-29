@@ -3,11 +3,11 @@
 a = 10 # this is how you declare a variable
 b = 20
 
-# this is how you do arithematic in python
+# this is how you do arithmetic in python
 c = a + b
 d = a - b
 e = a * b
-f = a / b # this is normal division which will yeild a floating point number
+f = a / b # this is normal division which will yield a floating point number
 g = b % a # should be read as "a modulo b" or simply as a - a * (a // b)
 h = b // a # this is floor division which will result in an integer output 
 
@@ -25,15 +25,15 @@ print(f"{b} // {a}: {h}")
 # you can use increment and decrement operators like so
 
 a += 10 # adds 10
-a -= 10 # substracts 10
+a -= 10 # subtracts 10
 a *= 10 # multiples by 10
 a /= 10 # divides by 10
-a %= 10 # modulos by 10
+a %= 10 # modulo by 10
 
 print()
 # this is how you customize the print function
 
-print("Hello, world", end = "!\n") # the "end" argument specify what the function will place ater the argument passed into it like normal
+print("Hello, world", end = "!\n") # the "end" argument specify what the function will place after the argument passed into it like normal
 
 # this is how you take user input from the console
 name = input("Tell me your name:")
@@ -58,7 +58,7 @@ try:
 except TypeError as e:
     print("See, if you try to change the string by indexing it, it will give an error")
 
-# but there is a way to change string, but using arithematic operators like so
+# but there is a way to change string, but using arithmetic operators like so
 string += ", and also about this."
 
 print(f"String after concatenation by another string: {string}")
@@ -79,7 +79,7 @@ if id(new_string) == id(string):
 else:
     print("They point to different addresses")
 
-# this is expecially dangerous for copying arrays
+# this is especially dangerous for copying arrays
 # which you declare like so
 
 arr1 = ["a", 123, 120.34, "Hello,", "World!"]
@@ -174,7 +174,7 @@ arr3 = arr1 + arr2
 
 print(arr3)
 
-# you can find the index of the first occurence of an element in a list like so
+# you can find the index of the first occurrence of an element in a list like so
 index = arr3.index(20)
 print(f'Index of element 20: {index}')
 
