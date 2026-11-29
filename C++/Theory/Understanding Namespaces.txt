@@ -1,0 +1,47 @@
+What is a namespace? And also why does it even exist? (Why are here? Just to suffer...)
+
+
+You know how there are multiple friend-groups in your life, one might be one which you became a part of in your college, one belonging to your
+school, one for the randoms you met in a COD lobby and so on. 
+
+And you also know that people are so unoriginal when it comes to naming each other right? (Please don't take it as a sign to name yourself something outrageous)
+But whenever you are given the context, you are aware about who is being referenced in a discussion. Like there is a guy named Peter in your school friend-group 
+and also a dude named Peter in your online friend group.
+
+But whenever you are talking about Peter, and you are with your online friend group (for instance), you know that the Peter being referenced is not the one which 
+belongs to your school friend-group. That is simply because you are not dumb, you know that given the context the same name can belong to multiple people. 
+
+But the key-point is, you are aware of the context. If I said something about Peter in the most generic way possible, and I am just a random person on the street, you 
+might not be able to tell which Peter I am referencing. And programming languages face the same problem. 
+
+You see the bad habit of using the same names again and again carries over to the programming field as well, namespaces are just a way of combating this bad habit.
+To be more specific, a namespace does exactly what your friend-group does, i.e. it creates a context field. A compiler just like you is not aware of which 
+variable you wanted to reference.
+
+Like:
+
+file1.cpp
+int adam = 1;
+
+file2.cpp
+int adam = 2;
+
+
+file3.cpp
+#include "file1.cpp"
+#include "file2.cpp"
+#include <iostream>
+
+int main(){
+    std::cout << adam << std::endl;
+}
+
+
+In the above shown example, there are two files namely file1.cpp and file2.cpp which both declare a variable named 'adam'.
+And there is a third file which imports the code in both the files and then tries printing the variable without any context. (pls ignore the fact that if you actually just compile file3 on its own, it will give you an error)
+But regardless, I think you get what I mean.
+
+
+When you define a namespace in C++, it creates a context. Because variables with the same names cannot exist in the same context. (ok pls ignore the fact that two people can have the same name in a friend group)
+So a namespace is used when you wanna re-use a variable name.
+
