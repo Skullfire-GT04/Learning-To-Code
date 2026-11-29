@@ -10,7 +10,7 @@ let new_obj = {};
 
 // here is how you can add key-value pairs
 
-// 1. The Brocket Notation
+// 1. The Bracket Notation
 obj["key"] = "value";
 
 // 2. The dot notation
