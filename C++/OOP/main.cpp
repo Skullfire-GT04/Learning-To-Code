@@ -34,6 +34,12 @@ class Human{
         num_of_humans++;
     }
 
+    // you can also define a destructor function, which as the name implies is run when the object is deleted
+    // like so
+    ~Human(){
+
+    }
+
     // this is how you define normal function members
     void talk(){
         std::cout << "Hello, my name is " << this->name << std::endl;

@@ -36,7 +36,7 @@ Most interpreted languages are based on the principle of "code once, run everywh
 and had to recompile the code for each specific machine. Interpreted languages change this by not compiling to assembly code but something called "bytecode", 
 the thing with bytecode is that it is the same everywhere.
 
-The bytecode produces by a python interpreter on person A's computer, for instance, will be the same if person B compiles the same code on their machine.
+The bytecode produced by a python interpreter on person A's computer, for instance, will be the same if person B compiles the same code on their machine.
 The difference comes when the program is actually run, there is two ways bytecode is turned into binary for execution:
 
 (i) Interpreter: a program called an interpreter is downloaded specific to each machine, which turns bytecode into machine code line-by-line as the program executes.

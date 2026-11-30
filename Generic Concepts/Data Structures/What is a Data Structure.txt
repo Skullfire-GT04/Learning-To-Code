@@ -13,6 +13,7 @@ default ones which are :
 (vi) Stack
 (vii) Heap
 (viii) Queue
+(ix) Graphs
 
 Each one is used in a different way, though I have to tell you something upfront, in memory i.e. in RAM, there is usually not that
 much of a difference between them, because at the end of the day all a data structure does is provide a way to access 
